@@ -1,0 +1,6 @@
+{
+  "name": "DIDAXIS.ORG",
+  "description": "Plataforma académico-investigativa con herramientas de colaboración en tiempo real, revisión por pares, seguimiento de citaciones, foros de debate y gestión de eventos científicos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

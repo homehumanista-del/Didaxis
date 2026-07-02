@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom palette matching a Swiss / Academic Editorial mood */
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #f1f5f9;
+  --color-slate-200: #e2e8f0;
+  --color-slate-300: #cbd5e1;
+  --color-slate-400: #94a3b8;
+  --color-slate-500: #64748b;
+  --color-slate-600: #475569;
+  --color-slate-700: #334155;
+  --color-slate-800: #1e293b;
+  --color-slate-900: #0f172a;
+  
+  --color-academic-gold: #c69c6d;
+  --color-academic-gold-hover: #b0895c;
+  --color-academic-navy: #1b2a47;
+  --color-academic-navy-light: #2c3e5e;
+}
+
+/* Custom layout scrollbars and global overrides */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  background-color: #fcfbfa; /* Academic soft off-white canvas */
+  color: #1a1e26;
+}
+
+/* Custom card styled transitions */
+.academic-card {
+  background: white;
+  border: 1px solid rgba(27, 42, 71, 0.08);
+  box-shadow: 0 4px 20px -2px rgba(27, 42, 71, 0.02), 0 2px 6px -1px rgba(27, 42, 71, 0.01);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.academic-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px -4px rgba(27, 42, 71, 0.05), 0 4px 12px -2px rgba(27, 42, 71, 0.02);
+  border-color: rgba(198, 156, 109, 0.4);
+}
+
+/* Markdown styling for scientific articles */
+.scientific-content {
+  line-height: 1.75;
+  font-size: 1.05rem;
+}
+
+.scientific-content h1 {
+  font-family: var(--font-serif);
+  font-size: 1.85rem;
+  font-weight: 700;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: #1b2a47;
+  border-bottom: 1px solid rgba(27, 42, 71, 0.1);
+  padding-bottom: 0.5rem;
+}
+
+.scientific-content h2 {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  font-weight: 600;
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+  color: #2c3e5e;
+}
+
+.scientific-content h3 {
+  font-family: var(--font-sans);
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #1a1e26;
+}
+
+.scientific-content p {
+  margin-bottom: 1.25rem;
+  text-align: justify;
+}
+
+.scientific-content ul, .scientific-content ol {
+  margin-left: 1.5rem;
+  margin-bottom: 1.25rem;
+  list-style-type: square;
+}
+
+.scientific-content li {
+  margin-bottom: 0.5rem;
+}
+
+.scientific-content code {
+  font-family: var(--font-mono);
+  background-color: #f1f5f9;
+  padding: 0.125rem 0.35rem;
+  border-radius: 0.25rem;
+  font-size: 0.9em;
+}
+
+.scientific-content pre {
+  font-family: var(--font-mono);
+  background-color: #0f172a;
+  color: #f8fafc;
+  padding: 1rem;
+  border-radius: 0.375rem;
+  overflow-x: auto;
+  margin-bottom: 1.25rem;
+}
